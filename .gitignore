@@ -1,0 +1,3 @@
+.agent-context/
+.venv/
+__pycache__/
